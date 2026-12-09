@@ -1,20 +1,20 @@
 {
-  "name": "energyquantified",
-  "package": "energyquantified",
-  "version": "1.0.0",
-  "title": "مكتبة energyquantified — مكتبة energyquantified للغة APL للغة APL",
-  "description": "مكتبة energyquantified للغة APL. كلمات عربية للغة APL تلف حزمة energyquantified.",
-  "entry": "energyquantified_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "energyquantified"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "energyquantified"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-energyquantified"
+ "name": "energyquantified",
+ "package": "energyquantified",
+ "version": "1.0.0",
+ "title": "مكتبة energyquantified للغة APL",
+ "description": "مكتبة energyquantified للغة APL. كلمات عربية للغة APL تلف حزمة energyquantified.",
+ "entry": "energyquantified_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "energyquantified"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "energyquantified"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-energyquantified"
 }
