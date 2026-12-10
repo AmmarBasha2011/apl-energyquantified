@@ -3,7 +3,7 @@
  "package": "energyquantified",
  "version": "1.0.0",
  "title": "مكتبة energyquantified للغة APL",
- "description": "مكتبة energyquantified للغة APL. كلمات عربية للغة APL تلف حزمة energyquantified.",
+ "description": "جلب سلاسل بيانات الطاقة من Energy Quantified بأسماء عربية: الاتصال والتحقق من المفتاح.",
  "entry": "energyquantified_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
